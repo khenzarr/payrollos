@@ -13,6 +13,11 @@ out/
 # Data (runtime generated)
 data/payroll.json
 
+# Demo video artifacts
+demo/
+demo_clips/
+PayrollOS_Demo.mp4
+
 # OS
 .DS_Store
 Thumbs.db
