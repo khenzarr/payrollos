@@ -1,0 +1,11 @@
+{
+  "id": "payrollos-policy-001",
+  "name": "PayrollOS Spending Policy",
+  "action": "deny",
+  "config": {
+    "max_per_user": 2000,
+    "max_batch_total": 10000,
+    "allowed_chains": ["eip155:1", "eip155:137", "eip155:8453"],
+    "description": "Enforces per-employee and batch-total spending limits for payroll transactions"
+  }
+}
